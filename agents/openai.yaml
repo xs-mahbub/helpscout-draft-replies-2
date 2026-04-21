@@ -1,0 +1,4 @@
+interface:
+  display_name: "Help Scout Draft Replies"
+  short_description: "Draft concise Help Scout replies from docs"
+  default_prompt: "Use $helpscout-draft-replies to draft short Help Scout responses from ThemeWinter docs for unassigned tickets."
